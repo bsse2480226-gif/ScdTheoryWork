@@ -1,0 +1,40 @@
+﻿@model MVCFirstApplication.Models.Entity.User;
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<form method="post">
+    <!-- Name Field -->
+    <div class="form-group">
+        <label for="Name">Name</label>
+        <input type="text" asp-for="name" class="form-control" required />
+    </div>
+
+    <!-- Email Field -->
+    <div class="form-group" style="margin-top: 10px;">
+        <label for="Email">Email</label>
+        <input type="email" id="Email" asp-for="EmailAddress" class="form-control" required />
+    </div>
+
+
+    <!-- Gender Checkboxes -->
+    <fieldset>
+        <legend class="mt-4">Gender</legend>
+        <div class="form-check">
+            <input class="form-check-input" asp-for="Gender" type="radio" id="optionsRadios1" value="m" checked="">
+            <label class="form-check-label" for="flexCheckDefault">
+                Male
+            </label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" asp-for="Gender" type="radio" id="optionsRadios2" value="f">
+            <label class="form-check-label" for="flexCheckChecked">
+                Female
+            </label>
+        </div>
+    </fieldset>
+
+    <!-- Submit Button -->
+    <button type="submit" class="btn btn-primary" style="margin-top: 15px;">Submit</button>
+</form>

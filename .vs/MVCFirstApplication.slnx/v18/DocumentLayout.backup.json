@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Asp projects\\MVCFirstApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\views\\registration\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\models\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\models\\entity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\mvcfirstapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\mvcfirstapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|c:\\asp projects\\mvcfirstapplication\\mvcfirstapplication\\migrations\\20261119193909_initailcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0187CA21-9B40-C5F2-5D24-3033E1F40B2F}|MVCFirstApplication\\MVCFirstApplication.csproj|solutionrelative:mvcfirstapplication\\migrations\\20261119193909_initailcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Home\\Edit.cshtml*",
+              "RelativeToolTip": "MVCFirstApplication\\Views\\Home\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-26T18:47:29.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "MVCFirstApplication\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T18:59:35.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Models\\Entity\\User.cs",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Models\\Entity\\User.cs",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Models\\Entity\\User.cs",
+              "RelativeToolTip": "MVCFirstApplication\\Models\\Entity\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T18:49:14.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Controllers\\RegistrationController.cs",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "MVCFirstApplication\\Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T13:58:58.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Program.cs",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Program.cs",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Program.cs",
+              "RelativeToolTip": "MVCFirstApplication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T19:29:21.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Registration\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Views\\Registration\\Index.cshtml",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Registration\\Index.cshtml",
+              "RelativeToolTip": "MVCFirstApplication\\Views\\Registration\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAADIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T14:20:41.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "MVCFirstApplication\\Controllers\\HomeController.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:35:20.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCFirstApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAACgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T13:59:29.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\appsettings.json",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\appsettings.json",
+              "RelativeToolTip": "MVCFirstApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-19T19:27:27.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20261119193909_InitailCreate.cs",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Migrations\\20261119193909_InitailCreate.cs",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Migrations\\20261119193909_InitailCreate.cs",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Migrations\\20261119193909_InitailCreate.cs",
+              "RelativeToolTip": "MVCFirstApplication\\Migrations\\20261119193909_InitailCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T19:39:10.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MVCFirstApplication",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\MVCFirstApplication.csproj",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\MVCFirstApplication.csproj",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\MVCFirstApplication.csproj",
+              "RelativeToolTip": "MVCFirstApplication\\MVCFirstApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-26T17:33:18.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCFirstApplication\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Asp projects\\MVCFirstApplication\\MVCFirstApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCFirstApplication\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAqwEYAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T13:59:34.733Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
